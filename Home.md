@@ -13,6 +13,7 @@ Welcome to my technical writing sample
 | Reference | Use it to provide additional information, such as a table with reference values, or additional information |
 
 ## Heading 2
+![image] ()
 
 ### Heading 3
 
